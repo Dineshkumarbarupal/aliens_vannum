@@ -1,0 +1,5 @@
+INFO:root:Deposited : 1000, New balance: 1100
+INFO:root:Withdraw: 1, Balance: 1099
+ERROR:root:Failed withdrow 100000 balance 1099
+2025-10-13 15:25:08,060 - INFO - Deposited : 1000, New balance: 1100
+2025-10-13 15:25:13,378 - INFO - Withdraw: 1000, Balance: 100
